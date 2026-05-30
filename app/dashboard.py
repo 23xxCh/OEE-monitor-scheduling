@@ -385,7 +385,8 @@ elif page == "📉 六大损失分析":
         st.subheader("损失 Pareto 图")
         if loss_data:
             df_pareto = pd.DataFrame(loss_data).sort_values("时间(min)", ascending=False)
-            df_pareto["累计百分比"] = (df_pareto["时间(min)"].cumsum() / df_pareto["时间(min)").sum() * 100)
+            col_name = "时间(min)"
+            df_pareto["累计百分比"] = df_pareto[col_name].cumsum() / df_pareto[col_name].sum() * 100
 
             fig = make_subplots(specs=[[{"secondary_y": True}]])
             fig.add_trace(go.Bar(x=df_pareto["损失类型"], y=df_pareto["时间(min)"],
