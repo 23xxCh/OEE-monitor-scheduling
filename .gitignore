@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+app/data/cache/
+app/data/production_data.csv
+data/production_data.csv
+.gstack/

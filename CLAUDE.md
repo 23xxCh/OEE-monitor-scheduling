@@ -85,3 +85,17 @@ All UI text, CSV headers, data labels, and variable names are in **Chinese (Simp
 - Scheduling base hour is 08:00; all time strings are `HH:MM` format
 - Plotly charts use `plotly_dark` template with industrial color palette (`#00e5ff` cyan, `#ff1744` red, `#00e676` green, `#ffab00` amber)
 - `sys.path.insert` in dashboard.py adds `models/` and `data/` to path at runtime
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues via `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default labels: needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout — one `CONTEXT.md` + `docs/adr/` at repo root. See `docs/agents/domain.md`.
